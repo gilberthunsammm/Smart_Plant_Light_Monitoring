@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <!-- Pengaturan karakter website -->
+    <meta charset="UTF-8">
+
+    <!-- Agar website responsif di HP dan komputer -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Judul website -->
+    <title>Smart Plant Monitoring</title>
+
+    <!-- Menghubungkan file CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- ================================= -->
+    <!-- HEADER WEBSITE                   -->
+    <!-- ================================= -->
+
+    <header class="header">
+
+        <h1>Smart Plant Monitoring</h1>
+
+        <p>
+            Monitoring intensitas cahaya tanaman secara realtime
+        </p>
+
+    </header>
+
+
+    <!-- ================================= -->
+    <!-- CONTAINER UTAMA                   -->
+    <!-- ================================= -->
+
+    <main class="container">
+
+
+        <!-- ================================= -->
+        <!-- KARTU INTENSITAS CAHAYA            -->
+        <!-- ================================= -->
+
+        <section class="card">
+
+            <h2>Intensitas Cahaya</h2>
+
+            <!-- Menampilkan nilai Lux terbaru -->
+            <div class="lux-value" id="currentLux">
+                0 Lux
+            </div>
+
+            <!-- Status koneksi database -->
+            <p class="connection-status" id="connectionStatus">
+                Menghubungkan database...
+            </p>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- BAGIAN GRAFIK GARIS                -->
+        <!-- ================================= -->
+
+        <section class="card chart-section">
+
+            <h2>Grafik Intensitas Cahaya</h2>
+
+            <p class="description">
+                Perubahan intensitas cahaya berdasarkan waktu pengukuran.
+            </p>
+
+            <!-- Tempat menampilkan grafik Chart.js -->
+            <div class="chart-container">
+
+                <canvas id="luxChart"></canvas>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- RIWAYAT DATA SENSOR                -->
+        <!-- ================================= -->
+
+        <section class="card">
+
+            <h2>Riwayat Sensor</h2>
+
+            <p class="description">
+                Data hasil pengukuran sensor cahaya.
+            </p>
+
+            <div class="table-container">
+
+                <table>
+
+                    <!-- Judul kolom tabel -->
+                    <thead>
+
+                        <tr>
+
+                            <th>ID</th>
+
+                            <th>Intensitas Cahaya</th>
+
+                            <th>Waktu</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <!-- Isi tabel akan diambil dari Supabase -->
+                    <tbody id="sensorTableBody">
+
+                        <tr>
+
+                            <td colspan="3">
+                                Memuat data...
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- ================================= -->
+    <!-- JAVASCRIPT LIBRARIES              -->
+    <!-- ================================= -->
+
+    <!-- Library Supabase -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- Library Chart.js untuk grafik -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Konfigurasi Supabase -->
+    <script src="js/config.js"></script>
+
+    <!-- Koneksi database Supabase -->
+    <script src="js/supabase.js"></script>
+
+    <!-- Program grafik dan monitoring -->
+    <script src="js/chart.js"></script>
+
+</body>
+
+</html>

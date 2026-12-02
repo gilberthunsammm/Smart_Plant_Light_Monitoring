@@ -1,0 +1,281 @@
+
+/*
+=================================================
+FILE: style.css
+PROJECT: Smart Plant Monitoring
+
+FUNGSI:
+Mengatur tampilan dan desain website.
+=================================================
+*/
+
+
+/* ============================================= */
+/* PENGATURAN DASAR WEBSITE                      */
+/* ============================================= */
+
+/* Mengatur semua elemen agar ukurannya konsisten */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Mengatur tampilan dasar halaman */
+body {
+
+    font-family: Arial, sans-serif;
+
+    background-color: #f1f5f2;
+
+    color: #1f2937;
+
+    min-height: 100vh;
+
+}
+
+
+/* ============================================= */
+/* HEADER WEBSITE                                */
+/* ============================================= */
+
+.header {
+
+    background-color: #194b35;
+
+    color: white;
+
+    padding: 30px;
+
+    margin: 25px 2%;
+
+    border-radius: 12px;
+
+}
+
+/* Judul utama website */
+.header h1 {
+
+    font-size: 30px;
+
+    margin-bottom: 8px;
+
+}
+
+/* Deskripsi header */
+.header p {
+
+    font-size: 15px;
+
+    color: #d1fae5;
+
+}
+
+
+/* ============================================= */
+/* CONTAINER UTAMA                               */
+/* ============================================= */
+
+.container {
+
+    width: 96%;
+
+    max-width: 1600px;
+
+    margin: auto;
+
+}
+
+
+/* ============================================= */
+/* KARTU KONTEN                                  */
+/* ============================================= */
+
+.card {
+
+    background-color: white;
+
+    padding: 25px;
+
+    margin-bottom: 25px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+
+}
+
+/* Judul setiap bagian */
+.card h2 {
+
+    color: #194b35;
+
+    font-size: 21px;
+
+    margin-bottom: 15px;
+
+}
+
+
+/* ============================================= */
+/* NILAI INTENSITAS CAHAYA                       */
+/* ============================================= */
+
+.lux-value {
+
+    font-size: 46px;
+
+    font-weight: bold;
+
+    color: #276749;
+
+    margin: 20px 0;
+
+}
+
+/* Status koneksi database */
+.connection-status {
+
+    color: #25845c;
+
+    font-size: 14px;
+
+}
+
+
+/* ============================================= */
+/* DESKRIPSI KONTEN                              */
+/* ============================================= */
+
+.description {
+
+    color: #64748b;
+
+    font-size: 14px;
+
+    margin-bottom: 20px;
+
+}
+
+
+/* ============================================= */
+/* GRAFIK INTENSITAS CAHAYA                      */
+/* ============================================= */
+
+.chart-section {
+
+    margin-top: 25px;
+
+}
+
+/* Mengatur ukuran area grafik */
+.chart-container {
+
+    position: relative;
+
+    width: 100%;
+
+    height: 350px;
+
+}
+
+
+/* ============================================= */
+/* TABEL RIWAYAT SENSOR                          */
+/* ============================================= */
+
+.table-container {
+
+    width: 100%;
+
+    overflow-x: auto;
+
+}
+
+/* Mengatur tabel */
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin-top: 15px;
+
+}
+
+/* Bagian judul tabel */
+thead {
+
+    background-color: #194b35;
+
+    color: white;
+
+}
+
+/* Mengatur seluruh sel tabel */
+th, td {
+
+    padding: 15px;
+
+    text-align: left;
+
+    border-bottom: 1px solid #e5e7eb;
+
+}
+
+/* Mengatur baris data */
+tbody tr:hover {
+
+    background-color: #f0fdf4;
+
+}
+
+
+/* ============================================= */
+/* RESPONSIVE DESIGN                             */
+/* ============================================= */
+
+/* Tampilan untuk perangkat mobile */
+@media (max-width: 600px) {
+
+    .header {
+
+        padding: 22px;
+
+        margin: 15px 2%;
+
+    }
+
+    .header h1 {
+
+        font-size: 23px;
+
+    }
+
+    .card {
+
+        padding: 18px;
+
+    }
+
+    .lux-value {
+
+        font-size: 36px;
+
+    }
+
+    .chart-container {
+
+        height: 280px;
+
+    }
+
+    th, td {
+
+        padding: 10px;
+
+        font-size: 13px;
+
+    }
+
+}
